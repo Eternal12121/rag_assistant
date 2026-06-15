@@ -1,0 +1,3 @@
+AI is transforming the world.
+RAG helps combine retrieval and generation.
+Streamlit builds UI apps easily.

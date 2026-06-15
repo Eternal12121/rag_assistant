@@ -1,0 +1,35 @@
+----- Chunk 1 -----
+
+Document QnA Sample PDF
+This document is created for testing a Document Question Answering (Doc QnA) system using
+RAG. It contains structured sections, headings, and sample questions that can be used for retrieval
+testing.
+
+----- Chunk 2 -----
+
+1. Company Policy
+All employees must follow office timing from 9:30 AM to 6:30 PM. Remote work is allowed only on
+Fridays with prior approval. Employees must maintain data confidentiality and follow security
+guidelines.
+
+----- Chunk 3 -----
+
+2. Hospital Information
+The hospital has 3 departments: Cardiology, Neurology, and Orthopedics. Emergency services are
+available 24/7. Appointments can be booked via the online portal or reception desk.
+
+----- Chunk 4 -----
+
+3. Academic Rules
+Students must maintain a minimum attendance of 75%. Exams are conducted twice per semester:
+Midterm and Final. Assignments must be submitted before the deadline to avoid penalties.
+
+----- Chunk 5 -----
+
+4. Sample Questions
+Q1: What are the working hours of employees?
+Q2: How many departments are in the hospital?
+Q3: What is the minimum attendance required for students?
+Q4: When are exams conducted?
+Q5: Is remote work allowed?
+
